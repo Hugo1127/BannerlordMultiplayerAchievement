@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<MountedArcheryTweaksConfig>
+    <!-- 总开关；false = 完全按原版（DLL 仍会加载） -->
+    <Enabled>true</Enabled>
+
+    <!-- 伤害：骑射命中时乘算（作用在护甲减伤前）；安全区间 0~20 -->
+    <PlayerDamageMultiplier>1.5</PlayerDamageMultiplier>
+
+    <!-- 精度：散布倍率，<1 更准；同时缩放移动/不稳/转向/加速四类惩罚；安全区间 0.02~5 -->
+    <PlayerAccuracyMultiplier>0.6</PlayerAccuracyMultiplier>
+
+    <!-- 原版“骑乘瞄准惩罚”保留比例：0=完全取消，1=原版不变，0.2=只保留 20%；安全区间 0~1 -->
+    <PlayerMountedPenaltyFactor>0.2</PlayerMountedPenaltyFactor>
+
+    <!-- 拉弓 / 装填速度倍率；安全区间 0.2~3 -->
+    <PlayerDrawSpeedMultiplier>1.2</PlayerDrawSpeedMultiplier>
+
+    <!-- 是否把弩也算作“骑射武器”（默认只管弓；打开后弩矢 Bolt 也吃伤害倍率） -->
+    <AffectCrossbow>false</AffectCrossbow>
+
+    <!-- 日志（排障用，稳定后可改回 false）。日志文件绝对路径见启动日志「日志=...」 -->
+    <LogStats>false</LogStats>
+    <LogDamage>false</LogDamage>
+</MountedArcheryTweaksConfig>

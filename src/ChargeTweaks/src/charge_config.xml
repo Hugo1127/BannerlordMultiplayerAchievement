@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 骑乘冲撞伤害倍率：只放大真人骑手撞人的伤害，AI 保持原版。
+     改完重启服务器（或换图）生效。 -->
+<ChargeTweaksConfig>
+    <!-- 玩家（真人）骑手造成的冲撞伤害倍率，必须 > 0 且 <= 1000。1.0 = 原版 -->
+    <PlayerMultiplier>20.0</PlayerMultiplier>
+
+    <!-- AI（机器人）骑手造成的冲撞伤害倍率。1.0 = 与原版一致（推荐，调这个最省事） -->
+    <BotMultiplier>1.0</BotMultiplier>
+
+    <!-- 友军被撞时是否也放大（默认 false；开友伤时建议保持 false） -->
+    <AffectFriendlyFire>false</AffectFriendlyFire>
+
+    <!-- 每秒最多放大多少次冲撞；超过的冲撞按原版伤害结算。0 = 不限制（默认 8） -->
+    <MaxEmpoweredHitsPerSecond>8</MaxEmpoweredHitsPerSecond>
+
+    <!-- 放大后的单次伤害上限；0 = 不限制（默认 0） -->
+    <MaxDamage>0</MaxDamage>
+
+    <!-- 调试：每次放大在服务器控制台打印一行伤害日志（排查问题时可临时改为 true） -->
+    <LogDamage>false</LogDamage>
+</ChargeTweaksConfig>

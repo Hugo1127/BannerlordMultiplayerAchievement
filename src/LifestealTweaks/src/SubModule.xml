@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+    <Name value="LifestealTweaks"/>
+    <Id value="LifestealTweaks"/>
+    <Version value="v1.0.0"/>
+    <ModuleCategory value="Server"/>
+    <DependedModules>
+        <DependedModule Id="Native"/>
+        <DependedModule Id="Multiplayer"/>
+    </DependedModules>
+    <SubModules>
+        <SubModule>
+            <Name value="LifestealTweaks"/>
+            <DLLName value="LifestealTweaks.dll"/>
+            <SubModuleClassType value="LifestealTweaks.LifestealSubModule"/>
+            <Tags/>
+        </SubModule>
+    </SubModules>
+</Module>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+    <Name value="MountedArcheryTweaks"/>
+    <Id value="MountedArcheryTweaks"/>
+    <Version value="v1.0.0"/>
+    <ModuleCategory value="Server"/>
+    <DependedModules>
+        <DependedModule Id="Native"/>
+        <DependedModule Id="Multiplayer"/>
+    </DependedModules>
+    <SubModules>
+        <SubModule>
+            <Name value="MountedArcheryTweaks"/>
+            <DLLName value="MountedArcheryTweaks.dll"/>
+            <SubModuleClassType value="MountedArcheryTweaks.MountedArcherySubModule"/>
+        </SubModule>
+    </SubModules>
+</Module>

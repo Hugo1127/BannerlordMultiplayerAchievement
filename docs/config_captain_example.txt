@@ -1,0 +1,22 @@
+ServerName CHANGE_ME
+GamePassword CHANGE_ME
+GameType Captain
+Map mp_sergeant_map_007
+CultureTeam1 empire
+CultureTeam2 sturgia
+RespawnPeriodTeam1 5
+RespawnPeriodTeam2 5
+RoundPreparationTimeLimit 25
+WarmupTimeLimitInSeconds 3600
+MaxNumberOfPlayers 12
+MinNumberOfPlayersForMatchStart 0
+RoundTotal 5
+MapTimeLimit 60
+RoundTimeLimit 420
+NumberOfBotsTeam1 0
+NumberOfBotsTeam2 1
+SingleSpawn true
+NumberOfBotsPerFormation 99
+AutoTeamBalanceThreshold 0
+end_game_after_mission_is_over
+start_game_and_mission

@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WarmupBotsTweaksConfig>
+    <!-- 总开关 -->
+    <Enabled>true</Enabled>
+
+    <!-- 只在 Captain（领军）模式生效 -->
+    <OnlyCaptainMode>true</OnlyCaptainMode>
+
+    <!-- 是否打印每次分配阵型 / 指派队长 / 每 5 秒状态汇总的详细日志（排障用，稳定后建议改 false） -->
+    <LogSpawn>false</LogSpawn>
+
+    <!-- 只有 AI 的阵营（对应侧 NumberOfBotsTeam1/2 > 0 且没有真人）在热身期补一个编队：
+         整批同一个随机兵种，人数 = min(80, 每阵型人数)。 -->
+    <GiveAiTeamsTroops>true</GiveAiTeamsTroops>
+
+    <!-- 热身期把落点沿同心环铺开，避免上百个 Agent 叠在同一坐标（复活挤住/崩溃的主修复项），
+         只影响热身期，正式回合自动还原。 -->
+    <SpreadSpawnPositions>true</SpreadSpawnPositions>
+
+    <!-- 分散半径（米），以原版刷兵点为圆心。太大可能把兵丢到墙里/障碍物上，6~8 比较安全 -->
+    <SpawnSpreadRadius>6</SpawnSpreadRadius>
+
+    <!-- 相邻落点间距（米）。1.0~1.3 与阵型密度接近；越小越省地方但越挤 -->
+    <SpawnSpreadSpacing>1.1</SpawnSpreadSpacing>
+</WarmupBotsTweaksConfig>

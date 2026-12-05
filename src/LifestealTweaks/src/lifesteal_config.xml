@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 吸血：真人玩家造成伤害时按「伤害 × 倍率」回血，不超过血量上限。
+     所有伤害类型都算，AI 不回血，骑马时由马造成的伤害归给骑手；改完重启服务器（或换图）生效。 -->
+<LifestealTweaksConfig>
+    <!-- 总开关；false = 完全按原版（DLL 仍会加载） -->
+    <Enabled>true</Enabled>
+
+    <!-- 回复倍率：1.0 = 回复与伤害等量的血量；0.5 = 回复一半；0 = 不回血。范围 0~100 -->
+    <HealMultiplier>0.5</HealMultiplier>
+
+    <!-- 单次回血上限；0 = 不限制。范围 0~1000000 -->
+    <MaxHealPerHit>0</MaxHealPerHit>
+
+    <!-- 是否计算友军伤害（含队友的马）。默认 false：打队友不回血，防止刷血 -->
+    <CountFriendlyFire>false</CountFriendlyFire>
+
+    <!-- 调试：每次回血在服务器控制台/日志打印一行。稳定后改回 false -->
+    <LogHeal>false</LogHeal>
+</LifestealTweaksConfig>

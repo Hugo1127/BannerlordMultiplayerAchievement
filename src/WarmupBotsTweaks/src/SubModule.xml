@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Module>
+    <Name value="WarmupBotsTweaks"/>
+    <Id value="WarmupBotsTweaks"/>
+    <Version value="v1.0.0"/>
+    <ModuleCategory value="Server"/>
+    <DependedModules>
+        <DependedModule Id="Native"/>
+        <DependedModule Id="Multiplayer"/>
+    </DependedModules>
+    <SubModules>
+        <SubModule>
+            <Name value="WarmupBotsTweaks"/>
+            <DLLName value="WarmupBotsTweaks.dll"/>
+            <SubModuleClassType value="WarmupBotsTweaks.WarmupBotsSubModule"/>
+            <Tags/>
+        </SubModule>
+    </SubModules>
+</Module>
